@@ -5,5 +5,5 @@ Työpisterasiat ja ristiinkytkentäteline on kalustettu seuraavan kaavion mukais
 
 # Verkon palvelut
 
-![Ristiinkytkentä drawio](https://github.com/annikul/A253verkko/assets/122267866/46f8cc5e-4f7a-48b2-8f4b-0235ef66df09)
+![Ristiinkytkentä drawio](https://github.com/annikul/A253verkko/assets/122267866/8a6b4b26-56fb-4458-994d-77b8a1f923d1)
 
